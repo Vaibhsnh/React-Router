@@ -24,7 +24,13 @@ const App = () => {
           className="cursor-pointer transition-colors hover:text-indigo-400"
           
         >
-          Cart
+          Contact
+        </p>
+        <p
+          className="cursor-pointer transition-colors hover:text-indigo-400"
+          
+        >
+          Services
         </p>
       </div>
 
