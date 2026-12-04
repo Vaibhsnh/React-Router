@@ -3,7 +3,7 @@ import React from 'react'
 const About = () => {
   return (
     <div>
-      <h1>About section</h1>
+      <h1>About Rendering...</h1>
     </div>
   )
 }
