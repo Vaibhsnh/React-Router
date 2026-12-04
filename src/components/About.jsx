@@ -2,7 +2,7 @@ import React from 'react'
 
 const About = () => {
   return (
-    <div>
+    <div className='h-screen text-white'>
       <h1>About Rendering...</h1>
     </div>
   )
