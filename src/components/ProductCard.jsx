@@ -1,13 +1,17 @@
 import React  from "react";
 import { ShoppingCart, Star, Heart, ArrowUpRight } from "lucide-react";
-
+import { useNavigate } from "react-router";
 
 const ProductCard = ({ products }) => {
-  
+  let navigate = useNavigate();
   return (
     <div className="group relative w-full max-w-sm overflow-hidden rounded-2xl border border-white/10 bg-[#171923] shadow-lg transition-all duration-300 hover:-translate-y-2 hover:border-indigo-500/40 hover:shadow-2xl hover:shadow-indigo-500/10">
       {/* Image Section */}
-      <div className="relative flex h-64 items-center justify-center bg-[#202330] p-8">
+      <div 
+       onClick={() => {
+          navigate(`/home/single-product-page/${products.id}`);
+        }}
+      className="relative flex h-64 items-center justify-center bg-[#202330] p-8">
         {/* Category */}
         <span className="absolute left-4 top-4 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium capitalize text-gray-300 backdrop-blur-md">
           {products.category}
