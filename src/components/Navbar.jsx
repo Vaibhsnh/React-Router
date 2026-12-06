@@ -15,7 +15,7 @@ const Navbar = () => {
 
         <div className="flex gap-15 font-bold text-xl">
           <NavLink to={"/"} className="transition-colors hover:text-indigo-400">Home</NavLink>
-          <NavLink to={"/single-product-page"} className="transition-colors hover:text-indigo-400">Products</NavLink>
+          <NavLink to={"/single-product-page/:id"} className="transition-colors hover:text-indigo-400">Products</NavLink>
           <NavLink to={"/about"} className="transition-colors hover:text-indigo-400">About</NavLink>
           <NavLink to={"/contact"} className="transition-colors hover:text-indigo-400">Contact</NavLink>
           <NavLink to={"/services"} className="transition-colors hover:text-indigo-400">Services</NavLink>
